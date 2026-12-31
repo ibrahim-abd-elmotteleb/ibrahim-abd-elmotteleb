@@ -4,7 +4,7 @@
 
 B.Sc. Computer Science and Information Technology, Egypt-Japan University of Science and Technology, 2026.
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-abdelmotteleb-158826277) · [Email](mailto:Ibrahimmoteleb@gmail.com)
+[Website](https://ibrahim-abd-elmotteleb.github.io) · [LinkedIn](https://www.linkedin.com/in/ibrahim-abdelmotteleb-158826277) · [Email](mailto:Ibrahimmoteleb@gmail.com)
 
 ## Projects
 
