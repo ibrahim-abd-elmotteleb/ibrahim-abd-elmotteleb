@@ -1,6 +1,6 @@
 # Ibrahim Abdelmotteleb
 
-**AI Engineer in Cairo, Egypt.** I build assistants that answer from a company's own documents, and I work on Arabic language AI.
+**AI Engineer in Giza, Egypt.** I build assistants that answer from a company's own documents, and I work on Arabic language AI.
 
 B.Sc. Computer Science and Information Technology, Egypt-Japan University of Science and Technology, 2026.
 
